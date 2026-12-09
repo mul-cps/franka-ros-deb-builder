@@ -1,0 +1,21 @@
+repositories:
+  src/franka_lock_unlock:
+    type: git
+    url: https://github.com/jk-ethz/franka_lock_unlock.git
+    version: v4.2.1-1
+  src/franka_ros2:
+    type: git
+    url: https://github.com/mul-cps/franka_ros2.git
+    version: 69d93d3ffec56ca5054b31fe7d267b38abe1aeec
+  src/franka_utils:
+    type: git
+    url: https://github.com/boschresearch/franka_utils.git
+    version: 0.1.1
+  src/libfranka:
+    type: git
+    url: https://github.com/mul-cps/libfranka.git
+    version: 2ffa9ea52909d0c8312eb326b09b991a0e46f999
+  src/mul_franka:
+    type: git
+    url: https://github.com/mul-cps/mul_franka.git
+    version: 8dd7b9f02dd9fddc52f3b2beb6e3c0f9952c4e25
