@@ -1,0 +1,414 @@
+Package: ros-jazzy-franka-bringup
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.26
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 69
+Depends: ros-jazzy-controller-manager, ros-jazzy-franka-description, ros-jazzy-franka-hardware, ros-jazzy-franka-robot-state-broadcaster, ros-jazzy-joint-state-broadcaster, ros-jazzy-joint-state-publisher, ros-jazzy-joint-trajectory-controller, ros-jazzy-robot-state-publisher, ros-jazzy-rviz2, ros-jazzy-xacro
+Filename: ./ros-jazzy-franka-bringup_0.1.0-92-g69d93d3-2026.12.14.22.26_amd64.deb
+Size: 7754
+MD5sum: 4dbb8ee7860f58fb211be71341043e2e
+SHA1: c808e5f526b60513d0da45361e9eb4696dd6eff6
+SHA256: a9fbfbe27aefbf541d7bd0da3fe810f6b494364d5f25e005657d6fe1a44cd5ac
+SHA512: f9a934bbed77adfbac73cc6dd72726e05e3ccb8a63ea5ba910c77cdd69d8bddc70dddbb09113f6d7a873631fc0c9a8d515e0d02d2b8bd1a0a4dc184103b00efb
+Homepage: https://index.ros.org/p/franka_bringup/#jazzy
+Description: Package with launch files and run-time configurations for using Franka Emika research robots with ros2_control
+
+Package: ros-jazzy-franka-description
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.10
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 10354
+Depends: ros-jazzy-joint-state-publisher-gui, ros-jazzy-moveit-resources-panda-moveit-config, ros-jazzy-rviz2, ros-jazzy-xacro
+Filename: ./ros-jazzy-franka-description_0.1.0-92-g69d93d3-2026.12.14.22.10_amd64.deb
+Size: 3022648
+MD5sum: 3d1b9e69feedb6ad83d3b9ce90cb5c6a
+SHA1: 609b4817e37b426af0c144a801df9925878f560c
+SHA256: 4d27a3ddfe7e7f4ee71ebfcd0e928c9a0dc7f888b0c10c41de8ead675501d8ed
+SHA512: 1ef3509a6957540d4de3e9f6911012e1bb56c5d8f5e92addc743d3fdf12177911db4827b82a4eae1334e055121acfe018b63d063c183e6e34868d17f54412da7
+Homepage: https://index.ros.org/p/franka_description/#jazzy
+Description: franka_description contains URDF files and meshes of Franka Emika robots
+
+Package: ros-jazzy-franka-example-controllers-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.23
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-franka-example-controllers
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 1559
+Depends: ros-jazzy-franka-example-controllers (= 0.1.0-92-g69d93d3-2026.12.14.22.23)
+Filename: ./ros-jazzy-franka-example-controllers-dbgsym_0.1.0-92-g69d93d3-2026.12.14.22.23_amd64.ddeb
+Size: 1520348
+MD5sum: 0b5cd1186d73ecea06ef9590a2f5b22d
+SHA1: 17c6317f45c44c087fa1d77304c401bf0d350fe5
+SHA256: 4377ce9a88c5abd0c631d639d124f3c4bd08a3439d361ca87419b42d235c42ee
+SHA512: d6f4bf6a2ced4ae090e3fa6b255f938833133799053d96f4e996caeee69727c21ec6d5070b3a4fc8655c74524101c6bb7a4e37592c7deae7f08c372a5adea6f0
+Description: debug symbols for ros-jazzy-franka-example-controllers
+Build-Ids: 35fcc848ff160878c32c9f7f034f6422ffc3df0a
+
+Package: ros-jazzy-franka-example-controllers
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.23
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 228
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-libfranka, ros-jazzy-controller-interface, ros-jazzy-franka-msgs, ros-jazzy-franka-semantic-components, ros-jazzy-generate-parameter-library, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-lifecycle
+Filename: ./ros-jazzy-franka-example-controllers_0.1.0-92-g69d93d3-2026.12.14.22.23_amd64.deb
+Size: 56778
+MD5sum: 51eb9c16e6a7559495233c8c2766cfe6
+SHA1: 0507cc67c5ce8d78549a154228ea71974dc5a727
+SHA256: 7e0b9aa4efef7a9fbba4f3b433dbd5a68f26f4fde79bd88d556e5221dc1bcb8c
+SHA512: d1f3bcf4ff4600332e7dabb8e12d4ed0c1346dd77241e8233ba2717caca570868b7219f7e5ebcd112014f2caeffce27e4226489731587daca2e39a7da2642221
+Homepage: https://index.ros.org/p/franka_example_controllers/#jazzy
+Description: franka_example_controllers provides example code for controlling Franka Emika research robots with ros2_control
+
+Package: ros-jazzy-franka-gripper-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.15
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-franka-gripper
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 2567
+Depends: ros-jazzy-franka-gripper (= 0.1.0-92-g69d93d3-2026.12.14.22.15)
+Filename: ./ros-jazzy-franka-gripper-dbgsym_0.1.0-92-g69d93d3-2026.12.14.22.15_amd64.ddeb
+Size: 2256950
+MD5sum: 8fb76f1c5480aa9d71e3e5d3fe1327d3
+SHA1: 74c2a2491385937b8a97cc3e3a55ca67989c4648
+SHA256: 3fa1db84a068ba9edeb3f9244e2bc6f44c065f7b6261ea0a8e3493e2fd88d80a
+SHA512: 0b53f7bd83cdacbe5afd30d43bd52533553d10550d9eb3b37403217fb09c828b2d28462c3c4c936cd6c7f20209ae0eb05628d6cb51bec0377d1d928f4de44f90
+Description: debug symbols for ros-jazzy-franka-gripper
+Build-Ids: 086e8531228506fb64bbc33baa52c1993e41fa61 5d8dd3843c16209a82855b7368b6e4e6dc7aef33
+
+Package: ros-jazzy-franka-gripper
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.15
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 555
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-libfranka, ros-jazzy-control-msgs, ros-jazzy-franka-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-action, ros-jazzy-rclcpp-components, ros-jazzy-rclpy, ros-jazzy-sensor-msgs, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-franka-gripper_0.1.0-92-g69d93d3-2026.12.14.22.15_amd64.deb
+Size: 130368
+MD5sum: 12d447e2ee0bf559238a92249139570d
+SHA1: dd9d721b09c24ab7a8cb74623a7885da737f5716
+SHA256: 171a766fdc5dadc2c1a91bb94bc33f8068c142c1e8d343d9028688659dc88890
+SHA512: 18e14197da2fd3b584d730fce89b1fc7ad54b36142d909bf0995c659c1f5411bb87cb4aba70f204ce6ec3d1f138c59b3c2d1a9687c8fd54f0779fa610ec1083e
+Homepage: https://index.ros.org/p/franka_gripper/#jazzy
+Description: This package implements the franka gripper of type Franka Hand for the use in ROS2
+
+Package: ros-jazzy-franka-hardware-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.17
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-franka-hardware
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 662
+Depends: ros-jazzy-franka-hardware (= 0.1.0-92-g69d93d3-2026.12.14.22.17)
+Filename: ./ros-jazzy-franka-hardware-dbgsym_0.1.0-92-g69d93d3-2026.12.14.22.17_amd64.ddeb
+Size: 628894
+MD5sum: 41a0fba0756b60f54f4d165497e4107d
+SHA1: 3541dd4787a2646dda5d6f578c6b8ba4752be291
+SHA256: d4e456c0b4d34474715ed517e78c2036ca20e81637ddc2f7acfc0f8e7a1e882f
+SHA512: 7df1a5442e218f0149029415ef66774e8726cefa45c553b41a462cf81b8837cb229c54b2b21fc86aa36557801c2e303f102ff60639203c822f47667430bca733
+Description: debug symbols for ros-jazzy-franka-hardware
+Build-Ids: ee177fbb121e7e96be18e6ac2492b020b224b709
+
+Package: ros-jazzy-franka-hardware
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.17
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 185
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-libfranka, ros-jazzy-franka-msgs, ros-jazzy-hardware-interface, ros-jazzy-pluginlib, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-franka-hardware_0.1.0-92-g69d93d3-2026.12.14.22.17_amd64.deb
+Size: 46158
+MD5sum: 7c12b2403641d2c9cdaee98e82316bd3
+SHA1: e00c50c5775b8906deda50812becfc33a3af9a00
+SHA256: b81fed6609e43bc5ab6dca2029f57d98d3e94f295724ab3cddb3d18eb782b896
+SHA512: 29995e907a5fbdd02fab97f10a12a51e70c4993d78af21700694c145b24a0e54c6981e80a4d7bc031c124c3907748f2bd567ea74d427e901fb491c19517f110d
+Homepage: https://index.ros.org/p/franka_hardware/#jazzy
+Description: franka_hardware provides hardware interfaces for using Franka Emika research robots with ros2_control
+
+Package: ros-jazzy-franka-lock-unlock
+Architecture: amd64
+Version: 4.2.1-1-2026.12.14.22.11
+Priority: optional
+Section: misc
+Maintainer: "jk-ethz" <ethz@juliankeller.net>
+Installed-Size: 73
+Depends: ros-jazzy-launch-xml
+Filename: ./ros-jazzy-franka-lock-unlock_4.2.1-1-2026.12.14.22.11_amd64.deb
+Size: 13938
+MD5sum: ed36420ed49a55a6e2e8e2fbbaf1a0c1
+SHA1: 7ca7f6f85137a862911f473d1c67164cdd9d32f0
+SHA256: 593255a6c64c077f8f9444c74c338228d387e64b4a359115006a872280403a81
+SHA512: 5652bb972dfb8fc8bb54e70a842aad1d6581bdb1f33ae45efcc00020aa3669774db340aebc044d41a18a1566d414c436d167a5a17fb106693eaa2925015379bf
+Homepage: https://github.com/jk-ethz/franka_lock_unlock
+Description: Lock or unlock the Franka Emika Panda joint brakes programmatically.
+
+Package: ros-jazzy-franka-moveit-config
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.20
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 94
+Depends: ros-jazzy-controller-manager, ros-jazzy-franka-description, ros-jazzy-franka-gripper, ros-jazzy-franka-hardware, ros-jazzy-joint-state-broadcaster, ros-jazzy-joint-state-publisher, ros-jazzy-joint-trajectory-controller, ros-jazzy-moveit-kinematics, ros-jazzy-moveit-planners-ompl, ros-jazzy-moveit-resources-panda-moveit-config, ros-jazzy-moveit-ros-move-group, ros-jazzy-moveit-ros-visualization, ros-jazzy-moveit-simple-controller-manager, ros-jazzy-robot-state-publisher, ros-jazzy-rviz2, ros-jazzy-xacro
+Filename: ./ros-jazzy-franka-moveit-config_0.1.0-92-g69d93d3-2026.12.14.22.20_amd64.deb
+Size: 14228
+MD5sum: f1195d8f196354eb61b46bde14a7277c
+SHA1: 8ae476ceafd2dfcd3eacf49afc0d0a44e1d59f8a
+SHA256: c27f5a90e3cbcd7a46d11a4b9ba038924ce032ada583fdf6c595570c7d0619a9
+SHA512: 6cc2c86393e03fdf0cd3e35516ae61b4c4e6171a937991d23fccf6ad30e0f45ca8db898cc6c6a6693ba8e7ff84d67f1cb06132b15d3f438ef25bcd49d6b3ac3d
+Homepage: https://index.ros.org/p/franka_moveit_config/#jazzy
+Description: Contains Moveit2 configuration files for Franka Emika research robots
+
+Package: ros-jazzy-franka-msgs-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.12
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-franka-msgs
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 2514
+Depends: ros-jazzy-franka-msgs (= 0.1.0-92-g69d93d3-2026.12.14.22.12)
+Filename: ./ros-jazzy-franka-msgs-dbgsym_0.1.0-92-g69d93d3-2026.12.14.22.12_amd64.ddeb
+Size: 1826296
+MD5sum: 3a0f3e7f8d9408f74beec68121020de1
+SHA1: 2bc17292ed1a4c7a2ce93c638ad8154e5eafe957
+SHA256: 6b682dac38926386594a31e26e2ba0eb4e0fa0379e4348ff6eb6745c4af8dfe8
+SHA512: e5f780794dbdcdfaf35b33c2c02c81d3e624d698d2b9cb4ad1c6d14470b7a046e1cddec5065c32e71e7bc8d21a42bc52b6f11417c27a48c9285ae224f529c71c
+Description: debug symbols for ros-jazzy-franka-msgs
+Build-Ids: 01bb627dd3f07a567f5683fa5853818fa4778356 1b86255f0bf24efc67b0d7f39fce2bd4b3d7aecc 387af999ef7c8a619c5d628f0e5d01599c66f5b7 3de205c8e28aaeb1b8257d502f6bef934f3195ab 41f79194d6bd8e02bf3041802e966a4a54a0a919 4cfc78430092129a28014cc36e440d0e8d4cab02 5ec75afe95a8bf995cb5a97ccbb8b5523d1327cd 6794df6658c245d261d960bae875340ebb3df22b 6869b81a06962456dc510d6d0a11d67643f5ce4f a2cca23e17345a2878e8ba236e68bb9e2235d6ef a40b7e591621a3a4a24954bc204f76bd637539dc
+
+Package: ros-jazzy-franka-msgs
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.12
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 5198
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 5.2), ros-jazzy-fastcdr, ros-jazzy-action-msgs, ros-jazzy-builtin-interfaces, ros-jazzy-rosidl-default-runtime, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-franka-msgs_0.1.0-92-g69d93d3-2026.12.14.22.12_amd64.deb
+Size: 319596
+MD5sum: 769879640c1ba5fccb7c9bee5a0de3ce
+SHA1: bf6a1e507770e83435493f1afa074f5813c3567a
+SHA256: 82b03a23141d62d8c0348844ddd8efd67d17c0231c204681f11fea6b1d4993cc
+SHA512: 48c7fe6d6f9694e55d27b10aec30bcaec4874f96db4182131d52826160d61306c1a46357300616418e5d1ac1391b8b58679f53aad537b677b30c97120f39474b
+Homepage: https://index.ros.org/p/franka_msgs/#jazzy
+Description: franka_msgs provides messages and actions specific to Franka Emika research robots
+
+Package: ros-jazzy-franka-robot-state-broadcaster-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.24
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-franka-robot-state-broadcaster
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 1073
+Depends: ros-jazzy-franka-robot-state-broadcaster (= 0.1.0-92-g69d93d3-2026.12.14.22.24)
+Filename: ./ros-jazzy-franka-robot-state-broadcaster-dbgsym_0.1.0-92-g69d93d3-2026.12.14.22.24_amd64.ddeb
+Size: 1003236
+MD5sum: 2fea4bae0112c97d4f1a8e4a3ce00aee
+SHA1: 5193d4d6ed4891044323ef9dd3a5f6abf17c4054
+SHA256: a512dd2b7949dcd2f86dc5904b41d45f55479ef2ff88108cf3b3453e39d6e991
+SHA512: bc0a32558d76de726eed6c00c0c74d4dc1d3687fff3766a9b3d1de67f284f22b8e6a2fee1a49761f8cf00c460935cd87785e3eaaf44a8ee74a00714749a9c62b
+Description: debug symbols for ros-jazzy-franka-robot-state-broadcaster
+Build-Ids: 2c08dcbf56622d6a00195623a4bf39c8313ae11c
+
+Package: ros-jazzy-franka-robot-state-broadcaster
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.24
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 262
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-builtin-interfaces, ros-jazzy-control-msgs, ros-jazzy-controller-interface, ros-jazzy-franka-msgs, ros-jazzy-franka-semantic-components, ros-jazzy-generate-parameter-library, ros-jazzy-pluginlib, ros-jazzy-rclcpp-lifecycle, ros-jazzy-rcutils, ros-jazzy-realtime-tools, ros-jazzy-sensor-msgs
+Filename: ./ros-jazzy-franka-robot-state-broadcaster_0.1.0-92-g69d93d3-2026.12.14.22.24_amd64.deb
+Size: 74672
+MD5sum: 8321d7669fecc47ffcb36e0a214cf596
+SHA1: 2d7e30328e8f91a17db19f4c73df23999e41cc8d
+SHA256: b134feb80d73bb2381f2d42b8417cc675b6544068243f9135dcf3faeb7ba68db
+SHA512: 1ef06b1eceed451174ad04f6c8f37a4652bd01a5730c1ca2f3bfbb076f953e675a9198bc8c0a13ee57286b3eb4bd14f9b915af993294e135e814a9ea26e2639d
+Homepage: https://index.ros.org/p/franka_robot_state_broadcaster/#jazzy
+Description: Broadcaster to publish robot states
+
+Package: ros-jazzy-franka-semantic-components-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.21
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-franka-semantic-components
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 511
+Depends: ros-jazzy-franka-semantic-components (= 0.1.0-92-g69d93d3-2026.12.14.22.21)
+Filename: ./ros-jazzy-franka-semantic-components-dbgsym_0.1.0-92-g69d93d3-2026.12.14.22.21_amd64.ddeb
+Size: 495282
+MD5sum: c9b0185685dbaffb53cfc5177f690459
+SHA1: ca08e98f758b86c857f47e1da7619ea547dbcd98
+SHA256: 1ef7cec3a04ecbfb6a1a58535b58ed379065d91f71540e4d34c1a027bc0a5d52
+SHA512: 6ec8bd86e92afd1d1a21a2548af46434fd7ab632274ff3209d20ebc61e4b00c5ac6d05d7e62a0bdab9b40d3fd6920bf91268139c77791560d8fbd83764ee4fe5
+Description: debug symbols for ros-jazzy-franka-semantic-components
+Build-Ids: debc2b4d2efe229aea9104570e4eae683e42219f
+
+Package: ros-jazzy-franka-semantic-components
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.21
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 120
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-libfranka, ros-jazzy-controller-interface, ros-jazzy-franka-hardware, ros-jazzy-franka-msgs, ros-jazzy-hardware-interface, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-franka-semantic-components_0.1.0-92-g69d93d3-2026.12.14.22.21_amd64.deb
+Size: 27492
+MD5sum: 69ce6b7afa1f2af3195e14951ca8d5ba
+SHA1: 8b1247acff13f15fde9e4475621ede18833c9f5f
+SHA256: cff500667fa45879b0170d4b03457ca6c68725d4a06806ca05f6232fccbf07b6
+SHA512: 56e474a04909e327b93aab25fb275c7a6dcebd5fa76fbc0d324061ed2b5e547c7bc94715699bfc1f0493047efd680855041785d69075e0ee51d80c5ed4d542f4
+Homepage: https://index.ros.org/p/franka_semantic_components/#jazzy
+Description: franka_semantic_components provides semantic components for using Franka Emika research robots with ros2_control
+
+Package: ros-jazzy-franka-utils-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.1-2026.12.14.22.19
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-franka-utils
+Maintainer: "Christian Rauch" <Christian.Rauch@de.bosch.com>
+Installed-Size: 1046
+Depends: ros-jazzy-franka-utils (= 0.1.1-2026.12.14.22.19)
+Filename: ./ros-jazzy-franka-utils-dbgsym_0.1.1-2026.12.14.22.19_amd64.ddeb
+Size: 1035880
+MD5sum: 6e6c6e0598ffb4078593bcac8a455541
+SHA1: 92e5000238c8d07176280be9c77a43cfaf448b6e
+SHA256: 8013f7489690654d479bf1bb94174f57f1a30a19b803f4199d5d9dbaa2228dfb
+SHA512: 41b828c6306f4622dc0a58f65fec96c44fec466a477bdd95cf8d57a716e52fe6b28e4e46bfa488015c17929099cfcfc8ebfea3735e076de496cbaf990518baad
+Description: debug symbols for ros-jazzy-franka-utils
+Build-Ids: 81b8679fcb515ce2375390cad6ef04cb465e0cdf b3ac8cb7658d90bad8bff248f50ea382271ef553
+
+Package: ros-jazzy-franka-utils
+Architecture: amd64
+Version: 0.1.1-2026.12.14.22.19
+Priority: optional
+Section: misc
+Maintainer: "Christian Rauch" <Christian.Rauch@de.bosch.com>
+Installed-Size: 66
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), liburdfdom-model4.0 (>= 4.0.0), ros-jazzy-libfranka, libeigen3-dev, liburdfdom-dev, liburdfdom-headers-dev
+Filename: ./ros-jazzy-franka-utils_0.1.1-2026.12.14.22.19_amd64.deb
+Size: 16436
+MD5sum: bff1efcf4654ded63e2928194922e4a4
+SHA1: 71f03c4cf9fb4ea3706a701862efb7e7854ca3be
+SHA256: 72c70a9a7a04c8be66a6ebeb34277a25801858ad78b118d7bdda413e9ce0062a
+SHA512: 4ddb1a622b26f3cd690949daff7af645095261c3da5ff3d449b06a110fa0894916a5e9a98c5efec2bc2a3a9915cdecf696a0ccf761849b3f6c8316a7598e387d
+Homepage: https://index.ros.org/p/franka_utils/#jazzy
+Description: utils for Franka robot
+
+Package: ros-jazzy-integration-launch-testing
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2026.12.14.22.13
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 65
+Filename: ./ros-jazzy-integration-launch-testing_0.1.0-92-g69d93d3-2026.12.14.22.13_amd64.deb
+Size: 9066
+MD5sum: ddc9838447106d28bc121e0ef0f0d149
+SHA1: 7176848cd81dbfdee5ecc27ecbac80e80ac08b28
+SHA256: 34736f56e59afa9898d3f9d62fedcbda5f010e6f0f7607ee83d7b956e330e43c
+SHA512: 084aea75e0181af5f5a08d6748588b4cd839dbd39306baa950ba726b9c7c15442a13e105bf573a097723021e25dbf00d2aa4f90f69ebe43ba6a052fa4f6407a2
+Homepage: https://index.ros.org/p/integration_launch_testing/#jazzy
+Description: Functional integration tests for franka controllers
+
+Package: ros-jazzy-libfranka-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.9.2-27-g2ffa9ea-2026.12.14.22.14
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-libfranka
+Maintainer: "Franka Robotics GmbH" <support@franka.de>
+Installed-Size: 7901
+Depends: ros-jazzy-libfranka (= 0.9.2-27-g2ffa9ea-2026.12.14.22.14)
+Filename: ./ros-jazzy-libfranka-dbgsym_0.9.2-27-g2ffa9ea-2026.12.14.22.14_amd64.ddeb
+Size: 7594478
+MD5sum: d7aab341b9a9f199197924f0c82cad67
+SHA1: 6fa745833c85ad0f3eb13912710e0199c8e5f8ab
+SHA256: b74717a96a0562716ddb7d17f2c9a3c132f73a5f8fc06e0011adb1686be58fb1
+SHA512: 39ffb86a5a820edd103a70e265f178d1bf5a1afcee57d57e1f9f73c523d37abc63200a802414853eae947232ae22412cce1a94d3729151dcf1fe67ad3f44607b
+Description: debug symbols for ros-jazzy-libfranka
+Build-Ids: 110956708d7b0f5a00c141ac19f315d663c957e6 266a0856398ad5d345a34b0096664cf03f7dddbf 2812569d29f70e612cf00a1b3b26ad03ceeb74c1 4a24a5b13a3826922b95e64c6010f54fbe849e57 4dca6887b15d9e76e2ccedb49f37910040ecf741 5346eed2f5f97f98e020d0ce2416f125ef8309d7 62e66708e18d5ca37fafa381cb494bb2d2708fe4 65f27f9c9b821f0ca6cda6197cb12e95eeccedb4 77fa04d55a90fa925447191427e7ac825c33bf17 8137d1dbcf61245caa30b48a29e39809934bb89b 90d647b4fd836030ecac9c4abcdd1fa311165c3c 964c6ef443488ef896225cc4674831c97f65bf8c 9b30f05867efedbdcdda309dbd852c637e54e25d a02e1cf4740d81a378aeab18e4512672bffcb0b6 a05ab4696e7d8213b492e1262bf96a1e0cbb98dc a4f21f799cb67e3c78dd03708efb271b5498b811 f34e41315722ca28f9b875a417616761ee3f27ac
+
+Package: ros-jazzy-libfranka
+Architecture: amd64
+Version: 0.9.2-27-g2ffa9ea-2026.12.14.22.14
+Priority: optional
+Section: misc
+Maintainer: "Franka Robotics GmbH" <support@franka.de>
+Installed-Size: 829
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libpocofoundation80t64 (>= 1.11.0), libpoconet80t64 (>= 1.11.0), libstdc++6 (>= 13.1), libpoco-dev
+Filename: ./ros-jazzy-libfranka_0.9.2-27-g2ffa9ea-2026.12.14.22.14_amd64.deb
+Size: 159806
+MD5sum: 39c78120ba97278d6d3dad7f622ac961
+SHA1: b2d2c58ffc7b7ade42faaf470fcbbf4240694507
+SHA256: c804dbb2e28f4ade9d50decd7ec17040e96579bd5b20c63b4a2e3df2168fc63d
+SHA512: 59f762514d03a54b3b640e7036ddf30ad841c21159d5b0e1d7ddc99ad1357fb2571070b99f16775a38e51aa573b4dd1f2dbfefa3c77e54f12cb86d44dc7f6ca9
+Homepage: http://wiki.ros.org/libfranka
+Description: libfranka is a C++ library for Franka Robotics research robots
+
+Package: ros-jazzy-mul-franka-description
+Architecture: amd64
+Version: 0-2026.12.14.22.20
+Priority: optional
+Section: misc
+Maintainer: "Christian Rauch" <Christian.Rauch@unileoben.ac.at>
+Installed-Size: 1361
+Depends: ros-jazzy-franka-description, ros-jazzy-orbbec-description, ros-jazzy-realsense2-description
+Filename: ./ros-jazzy-mul-franka-description_0-2026.12.14.22.20_amd64.deb
+Size: 313332
+MD5sum: 890de8cd2dd8c6aa17f2508dbe919c15
+SHA1: d53761cae6b8a4049b4d021f3e1ac332be1be943
+SHA256: 5e8ceecac3958339a6837525634dee7843d63bfa08e39f8d5d64d8a6c82e1e26
+SHA512: 6e5352d2ee316d05d9b2abf184179df820b3e69adeb9db8cc5a27735cee26b09f7c94a2e4e90faf16e0f1437d355b1b989f55dfe3c57c9391317a2c6502b1edf
+Homepage: https://index.ros.org/p/mul_franka_description/#jazzy
+Description: robot description files for the MUL Franka setup
+
+Package: ros-jazzy-mul-franka-launch
+Architecture: amd64
+Version: 0-2026.12.14.22.27
+Priority: optional
+Section: misc
+Maintainer: "Christian Rauch" <Christian.Rauch@unileoben.ac.at>
+Installed-Size: 90
+Depends: ros-jazzy-compressed-image-transport, ros-jazzy-control-msgs, ros-jazzy-controller-manager, ros-jazzy-depth-image-proc, ros-jazzy-franka-gripper, ros-jazzy-franka-moveit-config, ros-jazzy-franka-robot-state-broadcaster, ros-jazzy-joint-state-broadcaster, ros-jazzy-joint-state-publisher, ros-jazzy-joint-trajectory-controller, ros-jazzy-launch-ros, ros-jazzy-moveit-resources-panda-moveit-config, ros-jazzy-moveit-ros-move-group, ros-jazzy-moveit-servo, ros-jazzy-moveit-simple-controller-manager, ros-jazzy-mul-franka-description, ros-jazzy-orbbec-camera, ros-jazzy-realsense2-camera, ros-jazzy-robot-state-publisher, ros-jazzy-rosbag2-transport
+Filename: ./ros-jazzy-mul-franka-launch_0-2026.12.14.22.27_amd64.deb
+Size: 13120
+MD5sum: 6979d0c79ab85b8dd6d7e9b2060f1eac
+SHA1: 8cec44fca38253fabab263b79e554d0327d992c0
+SHA256: fb519cd61ae91e50ce4287788c5a1f8a276d9b2e07ef69e7ba3a367e477d684f
+SHA512: 4ccd4662950488548bee5f6fb6363119741919afc40e37fd40f2861c3a0ffdda0b381dc88eb2447ffe74a16541c7aa66beb85990e309c88310938cae262cc5e3
+Homepage: https://index.ros.org/p/mul_franka_launch/#jazzy
+Description: launch files for the MUL Franka
+
