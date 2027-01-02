@@ -1,0 +1,414 @@
+Package: ros-lyrical-franka-bringup
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.36
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 72
+Depends: ros-lyrical-controller-manager, ros-lyrical-franka-description, ros-lyrical-franka-hardware, ros-lyrical-franka-robot-state-broadcaster, ros-lyrical-joint-state-broadcaster, ros-lyrical-joint-state-publisher, ros-lyrical-joint-trajectory-controller, ros-lyrical-robot-state-publisher, ros-lyrical-rviz2, ros-lyrical-xacro
+Filename: ./ros-lyrical-franka-bringup_0.1.0-92-g69d93d3-2027.01.02.11.36_amd64.deb
+Size: 8140
+MD5sum: d17a0f288ecf6d01c2d2eb677e6d26d2
+SHA1: d86b8f4ca2541fef91fa88863aaad596744aff01
+SHA256: 224e37715c455bf86debf838b8e35e95c44fad0a7085eb429a0b311417b97755
+SHA512: 09eb3272f99361bf072235c31af4fe993c7a53f2094d0e762427c1586d7c648c251a322e3a5d7a0ac267a09e95096b6c00697c35d8f19dcfa599ebd0f548534e
+Homepage: https://index.ros.org/p/franka_bringup/#lyrical
+Description: Package with launch files and run-time configurations for using Franka Emika research robots with ros2_control
+
+Package: ros-lyrical-franka-description
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.20
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 10357
+Depends: ros-lyrical-joint-state-publisher-gui, ros-lyrical-moveit-resources-panda-moveit-config, ros-lyrical-rviz2, ros-lyrical-xacro
+Filename: ./ros-lyrical-franka-description_0.1.0-92-g69d93d3-2027.01.02.11.20_amd64.deb
+Size: 2994926
+MD5sum: 20ea54cc5330fd0d5c8bad8b98c45927
+SHA1: 97034e57118fc2c5efd8985388b8956aff8fe12f
+SHA256: ece56b38b09e684d17eb2237db3d1f4a67d6a6df4c9ce145c093029e04560009
+SHA512: d8b77ff7920ddd01b93c19ffc098b1fd7db3c97d9b6f72215c5395086e0f33310f3368a3c987efe11889d9c95ed18073d232f0d27d741eaf5fae6bf480539f14
+Homepage: https://index.ros.org/p/franka_description/#lyrical
+Description: franka_description contains URDF files and meshes of Franka Emika robots
+
+Package: ros-lyrical-franka-example-controllers-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.32
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-franka-example-controllers
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 1721
+Depends: ros-lyrical-franka-example-controllers (= 0.1.0-92-g69d93d3-2027.01.02.11.32)
+Filename: ./ros-lyrical-franka-example-controllers-dbgsym_0.1.0-92-g69d93d3-2027.01.02.11.32_amd64.ddeb
+Size: 1654630
+MD5sum: a25441b3a394216be41dd8c3b2559f6f
+SHA1: 8aed0fd46580f5ed14f8793b9589d1f03476d2ef
+SHA256: 1705192fa0a29c7dab23db0d4526c7136c6586786849a2addbf953ab6e245ff2
+SHA512: a7dfc52a7f0248228416c601a93885a8f13e58c14361e46d8e3bf7fd9678fbba1d5351ab352f60acd9074cff8b46dcebf885e2df0c5b0ac9fa2c6505b54b4aae
+Description: debug symbols for ros-lyrical-franka-example-controllers
+Build-Ids: ef8e3b0bdaedff2815b9ec179b3469149c432ff7
+
+Package: ros-lyrical-franka-example-controllers
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.32
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 254
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-lyrical-libfranka, ros-lyrical-controller-interface, ros-lyrical-franka-msgs, ros-lyrical-franka-semantic-components, ros-lyrical-generate-parameter-library, ros-lyrical-pluginlib, ros-lyrical-rclcpp, ros-lyrical-rclcpp-lifecycle
+Filename: ./ros-lyrical-franka-example-controllers_0.1.0-92-g69d93d3-2027.01.02.11.32_amd64.deb
+Size: 62340
+MD5sum: 4e0aba02e0636d361a44ef632bbe41cf
+SHA1: 757ef5c62a0c38136e94a5abd208a910ee5f6723
+SHA256: b503c62f4df69b8f34e7c637f83ecea5972cc0a5e0112107149f26cb4c7bf774
+SHA512: be7d2852c482860cb93087f98c0c52f8f3fe632e9ccdfe581bacf35f71041632d9d399a28d301bed563ba9e68b38c6fb2afae23ca026ea15b85ba88bb2832baa
+Homepage: https://index.ros.org/p/franka_example_controllers/#lyrical
+Description: franka_example_controllers provides example code for controlling Franka Emika research robots with ros2_control
+
+Package: ros-lyrical-franka-gripper-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.25
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-franka-gripper
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 2766
+Depends: ros-lyrical-franka-gripper (= 0.1.0-92-g69d93d3-2027.01.02.11.25)
+Filename: ./ros-lyrical-franka-gripper-dbgsym_0.1.0-92-g69d93d3-2027.01.02.11.25_amd64.ddeb
+Size: 2349488
+MD5sum: 878920445137c79960b339cb7469d975
+SHA1: 3fdfa6ace9cab4a5a37f2ad6a550bb3a8e4f018c
+SHA256: 9505797e22c1b1e65e9aea735319e7ca88b1be21b7c0e42f611dfd0d9199dd44
+SHA512: f43949d27b65d852e543f8f492ca8d13f665d48a2a9ce46b8060c34fe7eb591c3dc85850e12b13b590b648cdb4904f54d5b53218c95de688b7126cdd6e29c394
+Description: debug symbols for ros-lyrical-franka-gripper
+Build-Ids: 948d9fa283cbba5a58e77e3040226763dbaebf5c bf23ee9430cd75c01263c73466f17bf82a77a8f8
+
+Package: ros-lyrical-franka-gripper
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.25
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 590
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14), ros-lyrical-libfranka, ros-lyrical-control-msgs, ros-lyrical-franka-msgs, ros-lyrical-rclcpp, ros-lyrical-rclcpp-action, ros-lyrical-rclcpp-components, ros-lyrical-rclpy, ros-lyrical-sensor-msgs, ros-lyrical-std-srvs
+Filename: ./ros-lyrical-franka-gripper_0.1.0-92-g69d93d3-2027.01.02.11.25_amd64.deb
+Size: 136978
+MD5sum: 8dbc1112fad024dbb385dc50b571ff67
+SHA1: c12c2b34356358293ce6de1c407b3e00768b63f2
+SHA256: 856e731c341606f032ff28fdda5bc5f6b20442f4a646aba19f0e6e655ad7af42
+SHA512: 64afbfc412b0a63f555c528e2b626690995a0e9d8f29d0f246d4fc2b8883d7c92a848ccc61a74371a70c478eb3b9004005ec138d6b575792d3448b5cceb4a10c
+Homepage: https://index.ros.org/p/franka_gripper/#lyrical
+Description: This package implements the franka gripper of type Franka Hand for the use in ROS2
+
+Package: ros-lyrical-franka-hardware-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.27
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-franka-hardware
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 742
+Depends: ros-lyrical-franka-hardware (= 0.1.0-92-g69d93d3-2027.01.02.11.27)
+Filename: ./ros-lyrical-franka-hardware-dbgsym_0.1.0-92-g69d93d3-2027.01.02.11.27_amd64.ddeb
+Size: 690712
+MD5sum: 72f6e0fb3b82a53edb56643f619641a6
+SHA1: d84c5b9151fdb7f97675927fe6ab7803ca2d9547
+SHA256: c78ddff64d822da665735048e5e87335b5b238f5063337fff50a2a5ddd82fe04
+SHA512: b51756702cef93b3f8939a3ca99f26a7cf16acf5ccc1d846f1fad49724cd734dd46045d309e279ac8a79a75fe27750f6766650779cf58786ced592d2172f3d0d
+Description: debug symbols for ros-lyrical-franka-hardware
+Build-Ids: d6e27f6bc4f426d93efd99f4e9a41e213f4724ed
+
+Package: ros-lyrical-franka-hardware
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.27
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 197
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libfmt10 (>= 10.1.1+ds1), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-lyrical-libfranka, ros-lyrical-franka-msgs, ros-lyrical-hardware-interface, ros-lyrical-pluginlib, ros-lyrical-rclcpp
+Filename: ./ros-lyrical-franka-hardware_0.1.0-92-g69d93d3-2027.01.02.11.27_amd64.deb
+Size: 47916
+MD5sum: 27fc1427cda602c891c30574dd0ca616
+SHA1: 12d8e454aaf66f3b8f9fd26047a0870ff7981132
+SHA256: 9434a70f8fbce0cfe1e8fd2a6f9ef543fdb512e6e8a9c5e4e016c544fcf003f7
+SHA512: 18ad2ad5df07a4dd12cebedd7674b2b88c853b6325de90b49953b31b5b46a70a5203a6dc63cdc280e21dee64630270de1f70f7610381139627e8a4636ccdf411
+Homepage: https://index.ros.org/p/franka_hardware/#lyrical
+Description: franka_hardware provides hardware interfaces for using Franka Emika research robots with ros2_control
+
+Package: ros-lyrical-franka-lock-unlock
+Architecture: amd64
+Version: 4.2.1-1-2027.01.02.11.21
+Priority: optional
+Section: misc
+Maintainer: "jk-ethz" <ethz@juliankeller.net>
+Installed-Size: 76
+Depends: ros-lyrical-launch-xml
+Filename: ./ros-lyrical-franka-lock-unlock_4.2.1-1-2027.01.02.11.21_amd64.deb
+Size: 14694
+MD5sum: 271c55121030c5399471283ee477dd58
+SHA1: 3445e334fe10775c5f08eb0d6feaa933cec31dd0
+SHA256: 9f0dbe990a3b8e2c4fee2ccf64130144db67d43119b3a13be9be55d1df556d77
+SHA512: 20448347c0fad7ca99654a4614b520fdd5870c43705be3452e2b308222bb4a6886f2f5264b76a0afb3323bc8941cf080ffc2631c86ec270e31bfc0ed4a1aefd0
+Homepage: https://github.com/jk-ethz/franka_lock_unlock
+Description: Lock or unlock the Franka Emika Panda joint brakes programmatically.
+
+Package: ros-lyrical-franka-moveit-config
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.30
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 97
+Depends: ros-lyrical-controller-manager, ros-lyrical-franka-description, ros-lyrical-franka-gripper, ros-lyrical-franka-hardware, ros-lyrical-joint-state-broadcaster, ros-lyrical-joint-state-publisher, ros-lyrical-joint-trajectory-controller, ros-lyrical-moveit-kinematics, ros-lyrical-moveit-planners-ompl, ros-lyrical-moveit-resources-panda-moveit-config, ros-lyrical-moveit-ros-move-group, ros-lyrical-moveit-ros-visualization, ros-lyrical-moveit-simple-controller-manager, ros-lyrical-robot-state-publisher, ros-lyrical-rviz2, ros-lyrical-xacro
+Filename: ./ros-lyrical-franka-moveit-config_0.1.0-92-g69d93d3-2027.01.02.11.30_amd64.deb
+Size: 14616
+MD5sum: 23e5ab15a6df69b018f594f80be16881
+SHA1: 282eda3631c65971431884da6cd35b93e59f4546
+SHA256: 5926697aa36f6dbf37a50919008c6163a3527b56caa3899f239c5f8b94df21f8
+SHA512: 01f214aece1cd5eeb5b7d9d3b10a65dfc3ba6ae3cd34642e9aa95aecb0568a5adba0fd54733ec583db9ee09ce426907514418886d04632d59ef33893d6cacf02
+Homepage: https://index.ros.org/p/franka_moveit_config/#lyrical
+Description: Contains Moveit2 configuration files for Franka Emika research robots
+
+Package: ros-lyrical-franka-msgs-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.22
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-franka-msgs
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 2998
+Depends: ros-lyrical-franka-msgs (= 0.1.0-92-g69d93d3-2027.01.02.11.22)
+Filename: ./ros-lyrical-franka-msgs-dbgsym_0.1.0-92-g69d93d3-2027.01.02.11.22_amd64.ddeb
+Size: 1971804
+MD5sum: a888906b232e9c0f5e1697726996bd09
+SHA1: 1e155faf2f9a0d8b713e59cd9fa8c233d3687bae
+SHA256: ab152d53dcbf9bf1de4fce47a5111503a7861c9d72d56f4642dfb0ad8f4fde18
+SHA512: 3fc266d7c11f8ae58362ae617b67cea2740eef7c39cbe4a891109e78f8a624a4c80c02f7ef86b7808587c109a79c6e1df5b52320d51d905e8d2a50fb40bf560e
+Description: debug symbols for ros-lyrical-franka-msgs
+Build-Ids: 04c18c3a265f40bd8c8cbdea3646ddebfde6f19c 1023ced0d37d3b31429ec9449d76735ffd5eb0df 35f7c73fce4623f1e997956e46fb22c205b6889c 3cd637653dd6d3a042a12ce6b209a653aa1b3f5d 3db51f7e5a595e0180d49fc345a411dbe11668b2 7922a054a2099dba0aef8289b89df5a049438367 799a6404fc80fa028c34b96388713ee4497e3c5b 7d941d2e9595a8786f8f41cd418049af7b2fa8f7 b7f7ddde83f111c2629b672dabf5dbe4a9fb82e8 dc087221f4be7dd10691a57f7b35c7c327479367 f97ccf4b834e72d5601f38cb8deb842db3749f2d
+
+Package: ros-lyrical-franka-msgs
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.22
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 5453
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libpython3.14 (>= 3.14.1), libstdc++6 (>= 13), ros-lyrical-fastcdr, ros-lyrical-action-msgs, ros-lyrical-builtin-interfaces, ros-lyrical-rosidl-default-runtime, ros-lyrical-std-msgs
+Filename: ./ros-lyrical-franka-msgs_0.1.0-92-g69d93d3-2027.01.02.11.22_amd64.deb
+Size: 347150
+MD5sum: 19d4fab86c34479717ca98410fb979f0
+SHA1: 56e1ef12d094c8599ba2e6fa9c0c3b8cca678fcc
+SHA256: ae646f5ec23dbeff785daf3f9739159c4fa4bbe4f782bffe432a471001a8f2f1
+SHA512: f1b324c8b3c8af4256187f96f00f4f6b6af62e0f130a399ed6b043a4f5874f42c936a4283e82d39f07559be99a81a7e09531ccd8bda2cef696365cf7860f6a7e
+Homepage: https://index.ros.org/p/franka_msgs/#lyrical
+Description: franka_msgs provides messages and actions specific to Franka Emika research robots
+
+Package: ros-lyrical-franka-robot-state-broadcaster-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.34
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-franka-robot-state-broadcaster
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 1114
+Depends: ros-lyrical-franka-robot-state-broadcaster (= 0.1.0-92-g69d93d3-2027.01.02.11.34)
+Filename: ./ros-lyrical-franka-robot-state-broadcaster-dbgsym_0.1.0-92-g69d93d3-2027.01.02.11.34_amd64.ddeb
+Size: 1010230
+MD5sum: bdf64e44525d712968f3e9706ecce7d2
+SHA1: 4e31f6a47055fea366cc1c53bd3648bc2b8a3cc9
+SHA256: 60748d9c12100af4046e4f48ebb15f45b854db30e15113206da51bda0ede5920
+SHA512: 3aa430bdcfd4e83aa68501551778bac4f963bbd40f7c251d5c7617577acbe183ce3dbc1ffb401a2c61e80b9db4aade0097e457e4048d17125690c40236afcbe1
+Description: debug symbols for ros-lyrical-franka-robot-state-broadcaster
+Build-Ids: 99562044e18eb3dcd9a9eefc55eb7f5104681184
+
+Package: ros-lyrical-franka-robot-state-broadcaster
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.34
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 273
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-lyrical-builtin-interfaces, ros-lyrical-control-msgs, ros-lyrical-controller-interface, ros-lyrical-franka-msgs, ros-lyrical-franka-semantic-components, ros-lyrical-generate-parameter-library, ros-lyrical-pluginlib, ros-lyrical-rclcpp-lifecycle, ros-lyrical-rcutils, ros-lyrical-realtime-tools, ros-lyrical-sensor-msgs
+Filename: ./ros-lyrical-franka-robot-state-broadcaster_0.1.0-92-g69d93d3-2027.01.02.11.34_amd64.deb
+Size: 76874
+MD5sum: 96e091b0d426e92f24a1fb30e5e4864e
+SHA1: 86518991ccdc84ec4c9be5f0a98221dce8a38b11
+SHA256: 6f94fa58c747b875e8ca284f7e940ca2c51119732d3cce1e10997409ceb02588
+SHA512: c39c2b2d2fabae842a763d767bf68de1475ef14b2097a2a28167ae2b24093c83611fd7badc02b073b824b93b1f034741bb35539d3232d428f1e10358d4cae3f5
+Homepage: https://index.ros.org/p/franka_robot_state_broadcaster/#lyrical
+Description: Broadcaster to publish robot states
+
+Package: ros-lyrical-franka-semantic-components-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.31
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-franka-semantic-components
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 548
+Depends: ros-lyrical-franka-semantic-components (= 0.1.0-92-g69d93d3-2027.01.02.11.31)
+Filename: ./ros-lyrical-franka-semantic-components-dbgsym_0.1.0-92-g69d93d3-2027.01.02.11.31_amd64.ddeb
+Size: 523674
+MD5sum: d6875b9dbe5506a768a9bc13da702cb2
+SHA1: 24aea6ead7d59b7a9ab3718f81226425ecd96024
+SHA256: 49d4e9eee55f034fb2d311840db6c0b8ac13b93e8835f9d4247089c15b4b8ff7
+SHA512: 49f4827f77b0b0bc1461664b6028aa0cbe2847169b37eceb0a4f7c7139fcc7b7b9010de113e1db21bbdeffb4ee7b3cce11b158d315665385de265f52096778ee
+Description: debug symbols for ros-lyrical-franka-semantic-components
+Build-Ids: fa6d0dd01c411bdfb574bf1b87bdb9ab94bfa35c
+
+Package: ros-lyrical-franka-semantic-components
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.31
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 124
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-lyrical-libfranka, ros-lyrical-controller-interface, ros-lyrical-franka-hardware, ros-lyrical-franka-msgs, ros-lyrical-hardware-interface, ros-lyrical-rclcpp
+Filename: ./ros-lyrical-franka-semantic-components_0.1.0-92-g69d93d3-2027.01.02.11.31_amd64.deb
+Size: 27310
+MD5sum: 61e969d6739cae3c63cdb8abd0c12e58
+SHA1: e95fd7bc33337f0dd09eb0bcd37d54d3e2746574
+SHA256: 43b6960ec88c3156922d640db6eb9295ca7f427800cc1c754480fa142028c74f
+SHA512: ac886321a7daf54a48109394150ad2b9cbe4670c8122bfaf44d6518ff8ac4ac9e5e855d6ffeb7f4def5c4a1f76fb3f1fb3245059cfbc25e5babeedfe70fe776c
+Homepage: https://index.ros.org/p/franka_semantic_components/#lyrical
+Description: franka_semantic_components provides semantic components for using Franka Emika research robots with ros2_control
+
+Package: ros-lyrical-franka-utils-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.1.1-2027.01.02.11.28
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-franka-utils
+Maintainer: "Christian Rauch" <Christian.Rauch@de.bosch.com>
+Installed-Size: 1088
+Depends: ros-lyrical-franka-utils (= 0.1.1-2027.01.02.11.28)
+Filename: ./ros-lyrical-franka-utils-dbgsym_0.1.1-2027.01.02.11.28_amd64.ddeb
+Size: 1069106
+MD5sum: 9e9ac76648bcbcee250980619e7b0c31
+SHA1: a35a3ecb33f16789a0ad726b312362068ac3d505
+SHA256: 7084a2e930df037c81e5bfb95b16e89d61900acc011343c9e8985288b4ee31b5
+SHA512: 6b79206b09282d2667be2f3133a7ff20d5c77c32bd0e539b227d367e49623f1be791a6d2cc23a8e180cf034e0b52eee10413612390afd322ec66a612910bf813
+Description: debug symbols for ros-lyrical-franka-utils
+Build-Ids: 1b2e8bd767c718ddff036080bd29021a27893cee 8dc113bd7a1d7f676efbdf8d8e89a3e9293243e7
+
+Package: ros-lyrical-franka-utils
+Architecture: amd64
+Version: 0.1.1-2027.01.02.11.28
+Priority: optional
+Section: misc
+Maintainer: "Christian Rauch" <Christian.Rauch@de.bosch.com>
+Installed-Size: 66
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), liburdfdom-model5 (>= 5.1.0), ros-lyrical-libfranka, libeigen3-dev, liburdfdom-dev, liburdfdom-headers-dev
+Filename: ./ros-lyrical-franka-utils_0.1.1-2027.01.02.11.28_amd64.deb
+Size: 16820
+MD5sum: afa1beba27ce958ec2aec3eea828cd57
+SHA1: 772fd257e526f27a9eb661d1a82ab0db68e98dc3
+SHA256: 331384f6bd744d0d111c320cb4a6ae5f09ea9c2f2b0ae347a017468a2a7abaab
+SHA512: 115b045e548ce8cddcc2351865d20435ecc45d1f7cd3fb0744a19f7f34153dfa899d1803ea2e63a95779354d3deb40246c54e9800946d19c2c06bcb0f85880b6
+Homepage: https://index.ros.org/p/franka_utils/#lyrical
+Description: utils for Franka robot
+
+Package: ros-lyrical-integration-launch-testing
+Architecture: amd64
+Version: 0.1.0-92-g69d93d3-2027.01.02.11.23
+Priority: optional
+Section: misc
+Maintainer: "Franka Emika GmbH" <support@franka.de>
+Installed-Size: 69
+Filename: ./ros-lyrical-integration-launch-testing_0.1.0-92-g69d93d3-2027.01.02.11.23_amd64.deb
+Size: 9568
+MD5sum: 3f1ed1ddcad85cda1f3cf276ef610ed5
+SHA1: 8ffba1ef42e90e4faca096d9f0079772ec5b0eff
+SHA256: 90591e13a2292a1c606eba64a3f4add45f91ec61afa7903e64d7a4fcbc13253e
+SHA512: 62ed27be1eaf00e38c0b0f1d8704415f4b71fb5af5f4697d3bc503c2adc3607ecea8f043f8f3f76e8ed7208f166836fb6c5ccfb4917ba0d8aaf54846b298e475
+Homepage: https://index.ros.org/p/integration_launch_testing/#lyrical
+Description: Functional integration tests for franka controllers
+
+Package: ros-lyrical-libfranka-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 0.9.2-27-g2ffa9ea-2027.01.02.11.24
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-lyrical-libfranka
+Maintainer: "Franka Robotics GmbH" <support@franka.de>
+Installed-Size: 8168
+Depends: ros-lyrical-libfranka (= 0.9.2-27-g2ffa9ea-2027.01.02.11.24)
+Filename: ./ros-lyrical-libfranka-dbgsym_0.9.2-27-g2ffa9ea-2027.01.02.11.24_amd64.ddeb
+Size: 7722904
+MD5sum: 35ae345ae12bf64958f44f753a58c590
+SHA1: 7d534029bc1238a08ee7436b6705eb08d93ad4c6
+SHA256: 13deeac942138a7be2be445a334ef905009c12fe52bc070bfd0e2cde461e5e55
+SHA512: 8b5d2e39f1666930052cdbfd39b7f7c4f2fb9ca4e496d116749bcfe92219f913c0edef54f8ce3df232ea438748d8324962eaf8076190ccf511f0a924cd81bcb6
+Description: debug symbols for ros-lyrical-libfranka
+Build-Ids: 1543bf2b3de503785bf9612a751cb084eda859de 16c11ef6fca1bda5715a534d0486c5996e257f01 1b7ee4f1d981c57314e5fb2f48a2ab6c44e1d3fc 36ee7939149838c320e4e5094603054315a76f49 47c7850369ebf28d4048f4a81d8adcabf2cc656c 4d18d4e8c06a0962ac4070f1840bc2d3004958bd 7c6e5fd2bde58f4e3f421eb1fe1570f17bd1fbc2 81b3482015ba64e021666614b16ad50557cc5f5d 8e1c4e3ff82dbe9cb89d11d58794c7c99a7815b2 a5af532bdd662c3b46ebce8e090c768d210dea3b b5f72ecf723b6a4fc57296fb684ebd3cef08d08c c93b6f2363527bb5a0bce61da4938a5f736352fa dabbbcafadb503c893943dc29c6281972953c432 dd8c2000d092fc1fa25fe4ad1df61fe657ba8af5 dfb7d55dfed2299d31c8b2c3af3c87ef2a2324f5 e93b13f1a7f5e61295760ff9422c93953b249380 fa25c30fba5859b561e30107be59494879888cd8
+
+Package: ros-lyrical-libfranka
+Architecture: amd64
+Version: 0.9.2-27-g2ffa9ea-2027.01.02.11.24
+Priority: optional
+Section: misc
+Maintainer: "Franka Robotics GmbH" <support@franka.de>
+Installed-Size: 865
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libpocofoundation112 (>= 1.14.2), libpoconet112 (>= 1.14.2), libstdc++6 (>= 14), libpoco-dev
+Filename: ./ros-lyrical-libfranka_0.9.2-27-g2ffa9ea-2027.01.02.11.24_amd64.deb
+Size: 160534
+MD5sum: 17794b013f5f46247c4c225cc4fa3fc6
+SHA1: 4c0cc3b3bad7321443a1fcc1eb85c4f0f159b4b8
+SHA256: 5ba7bbb1454161b16746c778c793d070d0dbef9f4810bf836bcdea4376e4034b
+SHA512: 6fe81cebf726de3c5126a46e9001d8ca59cc689b99c11ffbdb5a7dfbdec3a32bd58dea247a784c50307193a4a75ddc25e95153d5a36ca5730ae3efb8c50815f8
+Homepage: http://wiki.ros.org/libfranka
+Description: libfranka is a C++ library for Franka Robotics research robots
+
+Package: ros-lyrical-mul-franka-description
+Architecture: amd64
+Version: 0-2027.01.02.11.29
+Priority: optional
+Section: misc
+Maintainer: "Christian Rauch" <Christian.Rauch@unileoben.ac.at>
+Installed-Size: 1364
+Depends: ros-lyrical-franka-description, ros-lyrical-orbbec-description, ros-lyrical-realsense2-description
+Filename: ./ros-lyrical-mul-franka-description_0-2027.01.02.11.29_amd64.deb
+Size: 313094
+MD5sum: e75448d3820e1ca7e59f3ffafa5f30f4
+SHA1: 3dfa76002214661948966c97e97b6aeda53288a4
+SHA256: cbf0b6e10efdca34a8d5c8bc77e77427bea8ed0dd1903f2d6c78312c7728fac3
+SHA512: 70379b8fe82ba0a58e582b4816ef6dfa310b3f7e008819f7141f09ca2310dea997ac9de5fab2b2522d4a403881279241861fc32b542ec5b8cba2891945701ff1
+Homepage: https://index.ros.org/p/mul_franka_description/#lyrical
+Description: robot description files for the MUL Franka setup
+
+Package: ros-lyrical-mul-franka-launch
+Architecture: amd64
+Version: 0-2027.01.02.11.37
+Priority: optional
+Section: misc
+Maintainer: "Christian Rauch" <Christian.Rauch@unileoben.ac.at>
+Installed-Size: 93
+Depends: ros-lyrical-compressed-image-transport, ros-lyrical-control-msgs, ros-lyrical-controller-manager, ros-lyrical-depth-image-proc, ros-lyrical-franka-gripper, ros-lyrical-franka-moveit-config, ros-lyrical-franka-robot-state-broadcaster, ros-lyrical-joint-state-broadcaster, ros-lyrical-joint-state-publisher, ros-lyrical-joint-trajectory-controller, ros-lyrical-launch-ros, ros-lyrical-moveit-resources-panda-moveit-config, ros-lyrical-moveit-ros-move-group, ros-lyrical-moveit-servo, ros-lyrical-moveit-simple-controller-manager, ros-lyrical-mul-franka-description, ros-lyrical-orbbec-camera, ros-lyrical-realsense2-camera, ros-lyrical-robot-state-publisher, ros-lyrical-rosbag2-transport
+Filename: ./ros-lyrical-mul-franka-launch_0-2027.01.02.11.37_amd64.deb
+Size: 13502
+MD5sum: 2a32c008a608d50aa4377b03bc7c01b2
+SHA1: 36028035e05437bda36b34ecfe84af83695df249
+SHA256: 3b01a3b8690e7ed6d296bc38d176ccedccd99c6106bb92da24a37aeca44e994e
+SHA512: 930b2a4494f874b72d20829dec95e6e08f10ca39d66b429bea3919666a43964a17e44529b3202c96d479a2e0b92d852b800a60396e62e823d8fd4e206728b8de
+Homepage: https://index.ros.org/p/mul_franka_launch/#lyrical
+Description: launch files for the MUL Franka
+
